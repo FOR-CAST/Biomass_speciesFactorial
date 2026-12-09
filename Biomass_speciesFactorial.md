@@ -1,7 +1,7 @@
 ---
 title: "Biomass_speciesFactorial Manual"
 subtitle: "v.1.1.0.9001"
-date: "Last updated: 2026-11-25"
+date: "Last updated: 2026-12-09"
 output:
   bookdown::html_document2:
     toc: true
@@ -20,10 +20,6 @@ always_allow_html: true
 # Biomass_speciesFactorial Module
 
 <!-- the following are text references used in captions for LaTeX compatibility -->
-(ref:Biomass-speciesFactorial) *Biomass_speciesFactorial*
-
-
-
 
 [![made-with-Markdown](figures/markdownBadge.png)](https://commonmark.org)
 
@@ -31,7 +27,7 @@ always_allow_html: true
 
 #### Authors:
 
-Eliot McIntire <eliot.mcintire@nrcan-rncan.gc.ca> [aut], Alex M. Chubaty <achubaty@for-cast.ca> [ctb]
+Eliot McIntire <eliot.mcintire@nrcan-rncan.gc.ca> \[aut\], Alex M. Chubaty <achubaty@for-cast.ca> \[ctb\]
 <!-- ideally separate authors with new lines, '\n' not working -->
 
 ## Module Overview
@@ -42,10 +38,10 @@ Create and run a factorial simulation experiment for LANDIS-II-like species trai
 
 ### Module inputs and parameters
 
-Table \@ref(tab:moduleInputs-Biomass-speciesFactorial) shows the full list of module inputs.
+Table <a href="#tab:moduleInputs-Biomass-speciesFactorial">1</a> shows the full list of module inputs.
 
 <table class="table" style="margin-left: auto; margin-right: auto;">
-<caption>(\#tab:moduleInputs-Biomass-speciesFactorial)(\#tab:moduleInputs-Biomass-speciesFactorial)List of (ref:Biomass-speciesFactorial) input objects and their description.</caption>
+<caption><span id="tab:moduleInputs-Biomass-speciesFactorial"></span>Table 1: (\#tab:moduleInputs-Biomass-speciesFactorial)List of <em>Biomass_speciesFactorial</em> input objects and their description.</caption>
  <thead>
   <tr>
    <th style="text-align:left;"> objectName </th>
@@ -64,11 +60,10 @@ Table \@ref(tab:moduleInputs-Biomass-speciesFactorial) shows the full list of mo
 </tbody>
 </table>
 
-Summary of user-visible parameters (Table \@ref(tab:moduleParams-Biomass-speciesFactorial))
-
+Summary of user-visible parameters (Table <a href="#tab:moduleParams-Biomass-speciesFactorial">3</a>)
 
 <table class="table" style="margin-left: auto; margin-right: auto;">
-<caption>(\#tab:moduleParams-Biomass-speciesFactorial)(\#tab:moduleParams-Biomass-speciesFactorial)List of (ref:Biomass-speciesFactorial) parameters and their description.</caption>
+<caption><span id="tab:moduleParams-Biomass-speciesFactorial"></span>Table 3: (\#tab:moduleParams-Biomass-speciesFactorial)List of <em>Biomass_speciesFactorial</em> parameters and their description.</caption>
  <thead>
   <tr>
    <th style="text-align:left;"> paramName </th>
@@ -203,17 +198,17 @@ Summary of user-visible parameters (Table \@ref(tab:moduleParams-Biomass-species
 
 ### Events
 
-
-
 <div class="figure">
-<img src="figures/Biomass_speciesFactorial_eventFlow.png" alt="(ref:Biomass-speciesFactorial) events, as read from the module code with its default parameters." width="100%" />
-<p class="caption">(\#fig:eventFlow-Biomass-speciesFactorial)(ref:Biomass-speciesFactorial) events, as read from the module code with its default parameters.</p>
+
+<img src="figures/Biomass_speciesFactorial_eventFlow.png" alt="Biomass_speciesFactorial events, as read from the module code with its default parameters." width="100%" />
+<p class="caption"><span id="fig:eventFlow-Biomass-speciesFactorial"></span>Figure 1: <em>Biomass_speciesFactorial</em> events, as read from the module code with its default parameters.</p>
+
 </div>
 
-Table \@ref(tab:eventObjects-Biomass-speciesFactorial) lists, for each object, the code that writes it and the code that only reads it.
+Table <a href="#tab:eventObjects-Biomass-speciesFactorial">5</a> lists, for each object, the code that writes it and the code that only reads it.
 
 <table class="table" style="width: auto !important; border-bottom: 0;">
-<caption>(\#tab:eventObjects-Biomass-speciesFactorial)Where each object of (ref:Biomass-speciesFactorial) is written and read, in run order.</caption>
+<caption><span id="tab:eventObjects-Biomass-speciesFactorial"></span>Table 5: Where each object of <em>Biomass_speciesFactorial</em> is written and read, in run order.</caption>
  <thead>
   <tr>
    <th style="text-align:left;"> Object </th>
@@ -249,53 +244,48 @@ Table \@ref(tab:eventObjects-Biomass-speciesFactorial) lists, for each object, t
 <sup></sup> Not shown, touching no object in the metadata: init: RunExperiment(), init: ReadExperimentFiles(), plot.</td></tr></tfoot>
 </table>
 
-
-#### .inputObjects {-}
+#### .inputObjects
 
 during simInit: defaults for inputs not supplied
 
-![](figures/Biomass_speciesFactorial_io_.inputObjects.png){width=100%}
+<img src="figures/Biomass_speciesFactorial_io_.inputObjects.png" style="width:100.0%" />
 
-
-
-#### Init() {-}
+#### Init()
 
 init event, step 1 of 3
 
-![](figures/Biomass_speciesFactorial_io_init_Init.png){width=100%}
+<img src="figures/Biomass_speciesFactorial_io_init_Init.png" style="width:100.0%" />
 
-
-
-#### init (own code) {-}
+#### init (own code)
 
 the init event's own code, outside the functions it calls
 
-![](figures/Biomass_speciesFactorial_io_init_own.png){width=100%}
+<img src="figures/Biomass_speciesFactorial_io_init_own.png" style="width:100.0%" />
 
-
-
-#### save {-}
+#### save
 
 once, at start
 
-![](figures/Biomass_speciesFactorial_io_save.png){width=100%}
+<img src="figures/Biomass_speciesFactorial_io_save.png" style="width:100.0%" />
 
 ### Plotting
 
 <!-- TODO -->
+
 Write what is plotted.
 
 ### Saving
 
 <!-- TODO -->
+
 Write what is saved.
 
 ### Module outputs
 
-Description of the module outputs (Table \@ref(tab:moduleOutputs-Biomass-speciesFactorial)).
+Description of the module outputs (Table <a href="#tab:moduleOutputs-Biomass-speciesFactorial">6</a>).
 
 <table class="table" style="margin-left: auto; margin-right: auto;">
-<caption>(\#tab:moduleOutputs-Biomass-speciesFactorial)(\#tab:moduleOutputs-Biomass-speciesFactorial)List of (ref:Biomass-speciesFactorial) outputs and their description.</caption>
+<caption><span id="tab:moduleOutputs-Biomass-speciesFactorial"></span>Table 6: (\#tab:moduleOutputs-Biomass-speciesFactorial)List of <em>Biomass_speciesFactorial</em> outputs and their description.</caption>
  <thead>
   <tr>
    <th style="text-align:left;"> objectName </th>
@@ -326,10 +316,11 @@ Description of the module outputs (Table \@ref(tab:moduleOutputs-Biomass-species
 
 <!-- TODO: updates and testing needed -->
 
-:::{.rmdwarning}
-⚠️ this section is very out of date and is unlikely to work ⚠️
-:::
+<div class="rmdwarning">
 
+⚠️ this section is very out of date and is unlikely to work ⚠️
+
+</div>
 
 ``` r
 ## This script is for running the species traits factorial design.
@@ -342,20 +333,13 @@ options(
   reproducible.showSimilarDepth = 5,
   reproducible.useMemoise = FALSE,
   spades.moduleCodeChecks = FALSE,
-  spades.recoveryMode = FALSE
+  spades.recoveryMode = FALSE,
+  spades.useRequire = FALSE ## simInit() must not install the modules' packages
 )
 
-## Packages
-if (!require("Require")) {
-  install.packages("Require")
-  require("Require")
-}
-Require("PredictiveEcology/SpaDES.install", upgrade = FALSE)
-installSpaDES()
-Require(
-  c("PredictiveEcology/SpaDES.core@development (== 1.0.9.9004)", "reproducible"),
-  upgrade = FALSE
-)
+## Packages: installed beforehand, e.g. by renv::restore(); this example installs none
+library(reproducible)
+library(SpaDES.core)
 
 ## Modules
 setPaths(
@@ -366,12 +350,8 @@ setPaths(
   outputPath = file.path(getwd(), "outputs")
 )
 
-moduleNameAndBranch <- c("Biomass_speciesParameters@EliotTweaks", "Biomass_speciesFactorial@main")
-lapply(moduleNameAndBranch, function(modName) {
-  Cache(getModule, file.path("PredictiveEcology", modName), overwrite = TRUE)
-})
-modules <- gsub("@.+", "", moduleNameAndBranch)
-modules <- c("Biomass_speciesFactorial", modules)
+## clone these modules and Biomass_core (which this module links to at init) into modulePath
+modules <- c("Biomass_speciesFactorial", "Biomass_speciesParameters")
 
 outputs <- data.frame(expand.grid(
   objectName = c("species", "speciesEcoregion"),
@@ -426,7 +406,6 @@ simOut <- simInitAndSpades(
   debug = 1
 )
 ```
-
 
 ### Links to other modules
 
