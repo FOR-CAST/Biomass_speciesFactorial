@@ -132,20 +132,13 @@ options(
   reproducible.showSimilarDepth = 5,
   reproducible.useMemoise = FALSE,
   spades.moduleCodeChecks = FALSE,
-  spades.recoveryMode = FALSE
+  spades.recoveryMode = FALSE,
+  spades.useRequire = FALSE ## simInit() must not install the modules' packages
 )
 
-## Packages
-if (!require("Require")) {
-  install.packages("Require")
-  require("Require")
-}
-Require("PredictiveEcology/SpaDES.install", upgrade = FALSE)
-installSpaDES()
-Require(
-  c("PredictiveEcology/SpaDES.core@development (== 1.0.9.9004)", "reproducible"),
-  upgrade = FALSE
-)
+## Packages: installed beforehand, e.g. by renv::restore(); this example installs none
+library(reproducible)
+library(SpaDES.core)
 
 ## Modules
 setPaths(
@@ -156,12 +149,8 @@ setPaths(
   outputPath = file.path(getwd(), "outputs")
 )
 
-moduleNameAndBranch <- c("Biomass_speciesParameters@EliotTweaks", "Biomass_speciesFactorial@main")
-lapply(moduleNameAndBranch, function(modName) {
-  Cache(getModule, file.path("PredictiveEcology", modName), overwrite = TRUE)
-})
-modules <- gsub("@.+", "", moduleNameAndBranch)
-modules <- c("Biomass_speciesFactorial", modules)
+## clone these modules and Biomass_core (which this module links to at init) into modulePath
+modules <- c("Biomass_speciesFactorial", "Biomass_speciesParameters")
 
 outputs <- data.frame(expand.grid(
   objectName = c("species", "speciesEcoregion"),
